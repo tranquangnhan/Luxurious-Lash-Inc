@@ -1,0 +1,2308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxurious Lash Inc — The Art of Effortless Beauty</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Premium eyelash extensions and beauty services in Farmingville, NY. Expert lash technicians providing luxurious, customized treatments for natural and dramatic looks.">
+  <meta name="keywords" content="eyelash extensions, lash extensions, beauty salon, Farmingville NY, luxury beauty, lash technician, volume lashes, hybrid lashes">
+  <meta name="author" content="Luxurious Lash Inc">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  <meta name="revisit-after" content="7 days">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luxurious Lash Inc — The Art of Effortless Beauty">
+  <meta property="og:description" content="Premium eyelash extensions and beauty services in Farmingville, NY. Expert lash technicians providing luxurious, customized treatments.">
+  <meta property="og:image" content="images/logo.png">
+  <meta property="og:url" content="https://luxuriouslashinc.com">
+  <meta property="og:site_name" content="Luxurious Lash Inc">
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Luxurious Lash Inc — The Art of Effortless Beauty">
+  <meta name="twitter:description" content="Premium eyelash extensions and beauty services in Farmingville, NY.">
+  <meta name="twitter:image" content="images/logo.png">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/logo.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/logo.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/logo.png">
+  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <style>
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --gold: #C4973E;
+      --gold-mid: #D4A94E;
+      --gold-light: #E8C878;
+      --gold-pale: #F7EDD6;
+      --black: #0D0C09;
+      --ink: #18160F;
+      --charcoal: #28231A;
+      --brown: #3A3020;
+      --muted: #6B6050;
+      --silver: #9A9080;
+      --fog: #C8BFB0;
+      --bone: #EDE7DC;
+      --cream: #F5F0E6;
+      --ivory: #FAF7F0;
+      --white: #FFFEFB;
+      --radius: 14px;
+      --font-sans: "Inter", sans-serif;
+      --font-serif: "Cormorant Garamond", serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: url('images/banner.png') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--ink);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--ivory);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 500;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 52px;
+      background: rgba(255, 254, 251, 0.95);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(196, 151, 62, 0.12);
+      transition: box-shadow 0.3s;
+    }
+
+    nav.scrolled {
+      box-shadow: 0 4px 40px rgba(0, 0, 0, 0.06);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .nav-gem {
+      width: 28px;
+      height: 28px;
+      background: var(--gold);
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-gem::after {
+      content: '✦';
+      font-size: 10px;
+      color: var(--white);
+    }
+
+    .nav-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      text-decoration: none;
+      position: relative;
+      padding-bottom: 2px;
+      transition: color 0.25s;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background: var(--gold);
+      transition: width 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--white);
+      background: var(--ink);
+      padding: 11px 26px;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: background 0.25s, transform 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    /* HERO */
+    .hero {
+      margin-top: 68px;
+      height: calc(100vh - 68px);
+      min-height: 600px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url('images/banner.png') no-repeat center center;
+      background-size: cover;
+    }
+
+    /* desktop banner override */
+    @media (min-width: 768px) {
+      .hero {
+        background-image: url('images/banner may tinh.png');
+        /* try to keep more of the banner visible without excessive cropping */
+        background-size: contain;
+        background-position: center top;
+      }
+      body {
+        background: url('images/banner may tinh.png') no-repeat center center fixed;
+        background-size: cover;
+      }
+    }
+
+    .hero-bg-l {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 52%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .hero-bg-l::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 50% at 30% 60%, rgba(196, 151, 62, 0.12), transparent 65%);
+    }
+
+    .hero-bg-r {
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 50%;
+      height: 100%;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-end;
+      padding: 16px;
+    }
+
+    .palette-wrap {
+      background: #0E0C06;
+      border-radius: 6px;
+      padding: 10px;
+      box-shadow: -20px 20px 60px rgba(0, 0, 0, 0.6);
+      transform: rotate(-5deg) translateY(-10px);
+    }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 50px);
+      grid-template-rows: repeat(6, 50px);
+      gap: 5px;
+    }
+
+    .pc {
+      border-radius: 50%;
+      box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.45), inset 0 -1px 3px rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(105deg, rgba(15, 12, 6, 0.55) 0%, rgba(15, 12, 6, 0.35) 50%, rgba(15, 12, 6, 0.5) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 860px;
+      padding: 0 40px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+      animation: riseIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    .badge-line {
+      width: 36px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.6;
+    }
+
+    .badge-text {
+      font-size: 10px;
+      font-weight: 300;
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .hero-h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(52px, 7.5vw, 96px);
+      font-weight: 400;
+      line-height: 1.02;
+      color: var(--white);
+      margin-bottom: 26px;
+      animation: riseIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both;
+    }
+
+    .hero-h1 em {
+      font-style: italic;
+      color: var(--gold-light);
+      display: block;
+    }
+
+    .hero-p {
+      font-size: 15px;
+      font-weight: 300;
+      color: rgba(255, 254, 251, 0.62);
+      line-height: 1.78;
+      max-width: 480px;
+      margin: 0 auto 46px;
+      animation: riseIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both;
+    }
+
+    .hero-btns {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 50px;
+      animation: riseIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.36s both;
+    }
+
+    .btn-fill {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      background: var(--ink);
+      color: var(--white);
+      padding: 15px 36px;
+      border-radius: 40px;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+    }
+
+    .btn-fill:hover {
+      background: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 40px rgba(196, 151, 62, 0.35);
+    }
+
+    .btn-outline-w {
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 254, 251, 0.75);
+      padding: 14px 36px;
+      border-radius: 40px;
+      border: 1.5px solid rgba(255, 254, 251, 0.25);
+      text-decoration: none;
+      transition: border-color 0.25s, color 0.25s;
+    }
+
+    .btn-outline-w:hover {
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+
+    .scroll-ind {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      animation: riseIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.5s both;
+    }
+
+    .scroll-txt {
+      font-size: 9px;
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      color: rgba(255, 254, 251, 0.3);
+      font-weight: 300;
+    }
+
+    .scroll-track {
+      width: 1px;
+      height: 40px;
+      background: rgba(255, 254, 251, 0.15);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .scroll-dot {
+      position: absolute;
+      top: -6px;
+      left: -2px;
+      width: 5px;
+      height: 5px;
+      background: var(--gold);
+      border-radius: 50%;
+      animation: dropDot 2s ease-in-out infinite;
+    }
+
+    @keyframes dropDot {
+      0% {
+        top: -6px;
+        opacity: 0;
+      }
+
+      30% {
+        opacity: 1;
+      }
+
+      100% {
+        top: 42px;
+        opacity: 0;
+      }
+    }
+
+    @keyframes riseIn {
+      from {
+        opacity: 0;
+        transform: translateY(32px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Makeup bottles in hero */
+    .bottle {
+      position: absolute;
+      border-radius: 4px 4px 3px 3px;
+      opacity: 0.55;
+    }
+
+    .compact-shape {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.6;
+      box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.4);
+    }
+
+    /* SECTION COMMONS */
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 300;
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* smaller eyebrow inside owner section */
+    .owner-text .eyebrow {
+      font-size: 8px;
+      margin-bottom: 10px;
+    }
+
+    .eyebrow.center {
+      justify-content: center;
+    }
+
+    .ey-line {
+      width: 28px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.6;
+    }
+
+    .sec-h {
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.12;
+    }
+
+    .sec-h.xl {
+      font-size: clamp(38px, 4.5vw, 60px);
+    }
+
+    .sec-h.lg {
+      font-size: clamp(30px, 3.5vw, 46px);
+    }
+
+    .sec-h em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .sec-p {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 420px;
+    }
+
+    /* OWNER INTRO */
+    .owner-intro {
+      padding: 80px 64px;
+      background: var(--ivory);
+    }
+
+    .owner-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    .owner-img {
+      flex: 1 1 300px;
+    }
+
+    .owner-img img {
+      width: 100%;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .owner-text {
+      flex: 1 1 300px;
+    }
+
+    .owner-text p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+
+    /* PROMOTIONS */
+    .promos {
+      padding: 100px 64px;
+      background: var(--white);
+    }
+
+    .promos-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    .promos-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 60px;
+    }
+
+    .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .p-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--bone);
+      background: var(--white);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s;
+      cursor: pointer;
+    }
+
+    .p-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 24px 64px rgba(28, 22, 10, 0.12);
+    }
+
+    .p-img {
+      height: 228px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .p-img-inner {
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s ease;
+    }
+
+    .p-card:hover .p-img-inner {
+      transform: scale(1.04);
+    }
+
+    .p-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 2;
+      background: var(--gold);
+      color: var(--white);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      padding: 5px 11px;
+      border-radius: 20px;
+    }
+
+    .p-body {
+      padding: 26px 24px 22px;
+    }
+
+    .p-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .p-desc {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+
+    .p-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 16px;
+      border-top: 1px solid var(--bone);
+    }
+
+    .p-price {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .p-now {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      font-weight: 400;
+      color: var(--gold);
+    }
+
+    .p-was {
+      font-size: 12px;
+      color: var(--fog);
+      text-decoration: line-through;
+    }
+
+    .p-link {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.25s, gap 0.25s;
+    }
+
+    .p-link:hover {
+      color: var(--gold);
+      gap: 10px;
+    }
+
+    /* SERVICES */
+    .services {
+      padding: 100px 64px;
+      background: var(--cream);
+    }
+
+    .services-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    .tabs-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 60px;
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: rgba(28, 22, 10, 0.06);
+      border-radius: 40px;
+      padding: 5px;
+      gap: 2px;
+    }
+
+    .tab {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 10px 22px;
+      border-radius: 30px;
+      color: var(--muted);
+      transition: all 0.25s;
+    }
+
+    .tab .ti {
+      font-size: 13px;
+      opacity: 0.7;
+    }
+
+    .tab.on {
+      background: var(--ink);
+      color: var(--white);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    }
+
+    .tab.on .ti {
+      opacity: 1;
+    }
+
+    .tab:hover:not(.on) {
+      color: var(--ink);
+      background: rgba(0, 0, 0, 0.06);
+    }
+
+    .panel {
+      display: none;
+    }
+
+    .panel.on {
+      display: block;
+      animation: panelFade 0.35s ease;
+    }
+
+    @keyframes panelFade {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .svc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--bone);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--white);
+    }
+
+    .svc-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 32px;
+      border-bottom: 1px solid var(--bone);
+      cursor: pointer;
+      transition: background 0.2s;
+      position: relative;
+    }
+
+    .svc-row:nth-child(odd) {
+      border-right: 1px solid var(--bone);
+    }
+
+    .svc-row:hover {
+      background: var(--ivory);
+    }
+
+    .svc-row::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--gold);
+      transform: scaleY(0);
+      transition: transform 0.25s;
+      transform-origin: bottom;
+    }
+
+    .svc-row:hover::before {
+      transform: scaleY(1);
+    }
+
+    .svc-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 4px;
+      letter-spacing: -0.01em;
+    }
+
+    .svc-desc {
+      font-size: 12px;
+      font-style: italic;
+      color: var(--silver);
+      font-weight: 300;
+      font-family: 'Libre Baskerville', serif;
+    }
+
+    .svc-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--ink);
+      white-space: nowrap;
+      margin-left: 24px;
+      flex-shrink: 0;
+    }
+
+    /* ABOUT */
+    .about {
+      padding: 110px 64px;
+      background: var(--white);
+    }
+
+    .about-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-vis {
+      position: relative;
+      height: 580px;
+    }
+
+    .a-main {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 650px;
+      height: 500px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: linear-gradient(145deg, #EDE6DA, #D8D0C2, #CBBBA8);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.12);
+    }
+
+    .a-inset {
+      position: absolute;
+      bottom: 0;
+      right: 10px;
+      width: 210px;
+      height: 165px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #D0D0D0, #A0A0A0);
+      border: 5px solid var(--white);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.16);
+    }
+
+    .a-stat {
+      position: absolute;
+      top: 40px;
+      right: 0;
+      background: var(--ink);
+      color: var(--white);
+      padding: 20px 28px;
+      border-radius: 40px 0 0 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      z-index: 10;
+    }
+
+    .a-stat-n {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      font-weight: 500;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .a-stat-l {
+      font-size: 9px;
+      font-weight: 300;
+      letter-spacing: 0.12em;
+      color: rgba(255, 254, 251, 0.5);
+      text-transform: uppercase;
+    }
+
+    .about-text .eyebrow {
+      margin-bottom: 14px;
+    }
+
+    .about-body {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.85;
+      margin-bottom: 36px;
+    }
+
+    .about-list {
+      list-style: none;
+      margin-bottom: 42px;
+    }
+
+    .about-list li {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--bone);
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--ink);
+      transition: color 0.2s;
+    }
+
+    .about-list li:hover {
+      color: var(--gold);
+    }
+
+    .a-icon {
+      width: 26px;
+      height: 26px;
+      border: 1.5px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 11px;
+      flex-shrink: 0;
+    }
+
+    .btn-dark-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      background: var(--ink);
+      color: var(--white);
+      padding: 15px 34px;
+      border-radius: 40px;
+      text-decoration: none;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+    }
+
+    .btn-dark-pill:hover {
+      background: var(--gold);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(196, 151, 62, 0.3);
+    }
+
+    /* GALLERY */
+    .gallery {
+      padding: 100px 64px;
+      background: var(--ivory);
+    }
+
+    .gallery-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    .gallery-sub {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 14px auto 52px;
+      line-height: 1.75;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .g-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      height: 420px;
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .g-card:hover {
+      transform: scale(1.02);
+    }
+
+    .g-bg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .g1 {
+      background: linear-gradient(170deg, #8FC0D0, #6A9BB0 20%, #8FAA70 50%, #4A7038);
+    }
+
+    .g2 {
+      background: linear-gradient(160deg, #3A5830, #4A7848 30%, #2A4828 70%, #1A3018);
+    }
+
+    .g3 {
+      background: #18160C;
+    }
+
+    .g-shadow {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10, 8, 4, 0.72) 0%, rgba(10, 8, 4, 0.08) 55%, transparent);
+    }
+
+    .g-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      color: var(--white);
+      font-weight: 700;
+      box-shadow: 0 4px 20px rgba(196, 151, 62, 0.5);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .g-card:hover .g-btn {
+      transform: translate(-50%, -50%) scale(1.12);
+      box-shadow: 0 8px 32px rgba(196, 151, 62, 0.6);
+    }
+
+    .g-info {
+      position: absolute;
+      bottom: 22px;
+      left: 22px;
+      right: 22px;
+    }
+
+    .g-tag {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .g-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--white);
+      line-height: 1.3;
+    }
+
+    /* TESTIMONIALS */
+    .testi {
+      background: var(--ink);
+      padding: 100px 64px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .testi::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(196, 151, 62, 0.06), transparent 65%);
+      pointer-events: none;
+    }
+
+    .testi-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    .testi-h {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px, 4.5vw, 56px);
+      font-style: italic;
+      font-weight: 400;
+      color: var(--white);
+      letter-spacing: -0.02em;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .stars {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 52px;
+    }
+
+    .star {
+      color: var(--gold);
+      font-size: 16px;
+    }
+
+    .t-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .t-card {
+      background: rgba(255, 254, 251, 0.04);
+      border: 1px solid rgba(255, 254, 251, 0.07);
+      border-radius: var(--radius);
+      padding: 36px 30px;
+      transition: background 0.3s, border-color 0.3s;
+    }
+
+    .t-card:hover {
+      background: rgba(255, 254, 251, 0.07);
+      border-color: rgba(196, 151, 62, 0.25);
+    }
+
+    .t-qmark {
+      font-family: 'Playfair Display', serif;
+      font-size: 56px;
+      line-height: 0.8;
+      color: var(--gold);
+      opacity: 0.3;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .t-quote {
+      font-family: 'Libre Baskerville', Georgia, serif;
+      font-style: italic;
+      font-size: 14px;
+      color: rgba(255, 254, 251, 0.7);
+      line-height: 1.75;
+      margin-bottom: 28px;
+    }
+
+    .t-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+
+    .t-role {
+      font-size: 10px;
+      font-weight: 300;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* CTA */
+    .cta {
+      padding: 110px 64px;
+      background: var(--cream);
+      text-align: center;
+    }
+
+    .cta-h {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(42px, 5.5vw, 72px);
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+
+    .cta-h em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .cta-p {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 420px;
+      margin: 0 auto 40px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--ivory);
+      padding: 80px 64px 0;
+    }
+
+    .ft-main {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 300px 1fr 1fr 1fr;
+      gap: 56px;
+      padding-bottom: 64px;
+    }
+
+    .ft-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .ft-gem {
+      width: 26px;
+      height: 26px;
+      background: var(--gold);
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+
+    .ft-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+    }
+
+    .ft-desc {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 26px;
+    }
+
+    .ft-socials {
+      display: flex;
+      gap: 10px;
+    }
+
+    .ft-soc {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1.5px solid var(--bone);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 14px;
+      color: var(--muted);
+      transition: all 0.25s;
+    }
+
+    .ft-soc:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: var(--gold-pale);
+    }
+
+    .ft-col h4 {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 22px;
+    }
+
+    .ft-links {
+      list-style: none;
+    }
+
+    .ft-links li {
+      margin-bottom: 12px;
+    }
+
+    .ft-links a {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.25s;
+    }
+
+    .ft-links a:hover {
+      color: var(--gold);
+    }
+
+    .ft-cr {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+
+    .ft-ci {
+      color: var(--gold);
+      font-size: 14px;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+
+    .ft-ct {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .nl-desc {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .nl-input {
+      width: 100%;
+      background: var(--white);
+      border: 1.5px solid var(--bone);
+      border-radius: 40px;
+      padding: 12px 18px;
+      font-family: 'Nunito Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--ink);
+      outline: none;
+      margin-bottom: 10px;
+      transition: border-color 0.25s;
+    }
+
+    .nl-input:focus {
+      border-color: var(--gold);
+    }
+
+    .nl-input::placeholder {
+      color: var(--fog);
+    }
+
+    .nl-btn {
+      width: 100%;
+      background: var(--ink);
+      color: var(--white);
+      border: none;
+      border-radius: 40px;
+      padding: 13px;
+      font-family: 'Nunito Sans', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.25s;
+    }
+
+    .nl-btn:hover {
+      background: var(--gold);
+    }
+
+    .ft-bot {
+      max-width: 1220px;
+      margin: 0 auto;
+      border-top: 1px solid var(--bone);
+      padding: 22px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .ft-copy {
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      color: var(--fog);
+      text-transform: uppercase;
+    }
+
+    .ft-legal {
+      display: flex;
+      gap: 24px;
+    }
+
+    .ft-legal a {
+      font-size: 11px;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--fog);
+      text-decoration: none;
+      transition: color 0.25s;
+    }
+
+    .ft-legal a:hover {
+      color: var(--gold);
+    }
+
+    /* SIDE PILL */
+    .side-pill {
+      position: fixed;
+      right: -44px;
+      top: 50%;
+      transform: translateY(-50%) rotate(90deg) translateX(50%);
+      z-index: 400;
+      background: var(--gold);
+      color: var(--white);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      padding: 10px 22px;
+      border-radius: 20px 20px 0 0;
+      text-decoration: none;
+      transition: background 0.25s;
+    }
+
+    .side-pill:hover {
+      background: var(--ink);
+    }
+
+    /* MODAL */
+    #modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(13, 12, 9, 0.82);
+      backdrop-filter: blur(8px);
+      z-index: 600;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    #modal.open {
+      display: flex;
+    }
+
+    .m-box {
+      background: var(--white);
+      border-radius: 20px;
+      max-width: 480px;
+      width: 100%;
+      padding: 48px;
+      position: relative;
+      animation: mIn 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      border-top: 3px solid var(--gold);
+    }
+
+    @keyframes mIn {
+      from {
+        opacity: 0;
+        transform: translateY(24px) scale(0.97);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .m-close {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      background: var(--bone);
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 14px;
+      cursor: pointer;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .m-close:hover {
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    .m-label {
+      font-size: 10px;
+      font-weight: 300;
+      letter-spacing: 0.45em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .m-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 30px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .m-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 44px;
+      font-weight: 400;
+      color: var(--gold);
+      margin-bottom: 20px;
+      line-height: 1;
+    }
+
+    .m-desc {
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 22px;
+    }
+
+    .m-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 32px;
+    }
+
+    .m-tag {
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      background: var(--gold-pale);
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+
+    /* SCROLL REVEAL */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .d1 {
+      transition-delay: 0.1s;
+    }
+
+    .d2 {
+      transition-delay: 0.2s;
+    }
+
+    .d3 {
+      transition-delay: 0.3s;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1100px) {
+      .nav-links {
+        display: none;
+      }
+
+      .promos,
+      .services,
+      .about,
+      .gallery,
+      .testi,
+      .cta {
+        padding-left: 36px;
+        padding-right: 36px;
+      }
+
+      footer {
+        padding-left: 36px;
+        padding-right: 36px;
+      }
+
+      .promo-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .promo-grid .p-card:last-child {
+        grid-column: span 2;
+        max-width: 460px;
+        margin: 0 auto;
+        width: 100%;
+      }
+
+      .svc-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .svc-row:nth-child(odd) {
+        border-right: none;
+      }
+
+      .about-inner {
+        grid-template-columns: 1fr;
+        gap: 48px;
+      }
+
+      .about-vis {
+        height: 350px;
+      }
+
+      .a-main {
+        width: 280px;
+        height: 350px;
+      }
+
+      .a-stat {
+        top: 20px;
+        right: 10px;
+      }
+
+      .a-stat-n {
+        font-size: 32px;
+      }
+
+      .a-inset {
+        width: 160px;
+        height: 128px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gallery-grid .g-card:last-child {
+        grid-column: span 2;
+      }
+
+      .t-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ft-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 36px;
+      }
+
+      .ft-bot {
+        flex-direction: column;
+        gap: 14px;
+        text-align: center;
+      }
+    
+
+      nav {
+        padding: 0 24px;
+      }
+
+      .about-inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .about-vis {
+        height: 300px;
+        position: static;
+      }
+
+      .about-text {
+        padding: 0 18px;
+      }
+
+      .a-main {
+        position: relative;
+        width: 100%;
+        height: 280px;
+        margin-bottom: 20px;
+      }
+
+      .a-stat {
+        top: 18px;
+        right: 8px;
+        padding: 12px 18px;
+      }
+
+      .a-stat-n {
+        font-size: 28px;
+      }
+
+      .a-stat-l {
+        font-size: 8px;
+      }
+
+      .hero-h1 {
+        font-size: 42px;
+      }
+
+      .hero-btns {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .promo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .promo-grid .p-card:last-child {
+        grid-column: span 1;
+        max-width: 100%;
+      }
+
+      .tabs {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid .g-card:last-child {
+        grid-column: span 1;
+      }
+
+      .ft-main {
+        grid-template-columns: 1fr;
+      }
+
+      footer {
+        padding: 48px 24px 0;
+      }
+
+      .side-pill {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="side-pill" href="tel:(631) 346-3222">Book Now</a>
+
+  <!-- ── NAV ── -->
+  <nav id="mainnav">
+    <a class="nav-logo" href="#">
+      <img src="images/logo.png" alt="Luxurious Lash" style="height:50px;max-width:250px;object-fit:contain;">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#promos">Promotions</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="tel:(631) 346-3222">Book Now</a>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+   
+    <div class="hero-veil"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-line"></span>
+        <span class="badge-text">The Art of Effortless Beauty</span>
+        <span class="badge-line"></span>
+      </div>
+      <h1 class="hero-h1">Elevate Your<br><em>Natural Gaze</em></h1>
+      <p class="hero-p">Experience premium eyelash extensions and luxury head spa treatments in the heart of
+        sophistication.</p>
+      <div class="hero-btns">
+        <a href="#cta" class="btn-fill">Book Appointment</a>
+        <a href="#services" class="btn-outline-w">View Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── OWNER INTRO ── -->
+  <section class="owner-intro" id="owner">
+    <div class="owner-inner reveal">
+      <div class="owner-img">
+        <img src="images/gioithieu.jpg" alt="Chủ tiệm spa">
+      </div>
+      <div class="owner-text">
+        <div class="eyebrow"><span class="ey-line"></span>Meet our founder </div>
+        <h2 class="sec-h lg">CHRISTINA THANH NGUYEN</h2>
+        <p>As the founder of Luxurious Lash, my mission is to provide a relaxing and professional beauty experience for every client. At our lash bar in Farmingville, we specialize in creating beautiful, customized lash extensions — from full sets to fill-ins — designed to enhance your natural beauty.
+
+Beyond lashes, Luxurious Lash also offers a range of beauty services including waxing, nail care, and lash perming. Our goal is to help every client feel confident, refreshed, and cared for through high-quality services and attention to detail.
+
+We value our clients’ time and strive to provide the best service possible. If you need to cancel or reschedule your appointment, please notify us at least 24 hours in advance.
+
+All payments and deposits are non-refundable, and once a service is completed, all sales are final. However, if you have any concerns about your lashes, please contact us within 24–48 hours so we can assess and, if needed, arrange a small touch-up.
+
+At Luxurious Lash, beauty is more than a service — it’s an experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROMOTIONS ── -->
+  <section class="promos" id="promos">
+    <div class="promos-inner">
+      <div class="promos-top reveal">
+        <div>
+          <div class="eyebrow"><span class="ey-line"></span>Limited Time Offers</div>
+          <h2 class="sec-h xl">Exclusive Promotions</h2>
+        </div>
+        <p class="sec-p" style="max-width:320px;">Indulge in our premium services at a special price. Book now to secure
+          your spot.</p>
+      </div>
+      <div class="promo-grid">
+        <div class="p-card reveal d1"
+          onclick="openM('Hybrid Set','$170','The perfect blend of classic and volume lashes for a naturally full, textured look.','Natural look,Textured dimension,Custom blend,20% off')">
+          <div class="p-img">
+            <div class="p-img-inner" style="height:100%;position:relative;overflow:hidden;">
+              <div class="p-badge">20% OFF</div>
+              <img src="images/sp1.jpg" alt="Hybrid Set" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+          </div>
+          <div class="p-body">
+            <h3 class="p-name">Hybrid Set</h3>
+            <p class="p-desc">The perfect blend of classic and volume lashes for a naturally full look.</p>
+            <div class="p-foot">
+              <div class="p-price"><span class="p-now">$170</span><span class="p-was">$212</span></div>
+              <a class="p-link" href="tel:(631) 346-3222">Book <span>→</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="p-card reveal d2"
+          onclick="openM('Volume Lash Set','$210','Transform your look with lush, full volume lashes for maximum impact and glamour.','Max fullness,Lightweight fans,Long-lasting,20% off')">
+          <div class="p-img">
+            <div class="p-img-inner" style="height:100%;position:relative;overflow:hidden;">
+              <div class="p-badge">20% OFF</div>
+              <img src="images/sp2.jpg" alt="Volume Lash Set" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+          </div>
+          <div class="p-body">
+            <h3 class="p-name">Volume Lash Set</h3>
+            <p class="p-desc">Transform your look with lush, full volume lashes for maximum impact.</p>
+            <div class="p-foot">
+              <div class="p-price"><span class="p-now">$210</span><span class="p-was">$262</span></div>
+              <a class="p-link" href="tel:(631) 346-3222">Book <span>→</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="p-card reveal d3"
+          onclick="openM('Platinum Head Spa','$120','Rejuvenate your scalp and hair with our comprehensive Platinum Head Spa treatment.','Deep cleansing,Scalp massage,Stress relief,20% off')">
+          <div class="p-img">
+            <div class="p-img-inner" style="height:100%;position:relative;overflow:hidden;">
+              <div class="p-badge">20% OFF</div>
+              <img src="images/sp3.jpg" alt="Platinum Head Spa" style="width:100%;height:100%;object-fit:cover;">
+            </div>
+          </div>
+          <div class="p-body">
+            <h3 class="p-name">Platinum Head Spa</h3>
+            <p class="p-desc">Rejuvenate your scalp and hair with our luxurious Platinum treatment.</p>
+            <div class="p-foot">
+              <div class="p-price"><span class="p-now">$120</span><span class="p-was">$150</span></div>
+              <a class="p-link" href="tel:(631) 346-3222">Book <span>→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="services" id="services">
+    <div class="services-inner">
+      <div class="reveal" style="text-align:center;margin-bottom:40px;">
+        <div class="eyebrow center"><span class="ey-line"></span>Our Menu<span class="ey-line"></span></div>
+        <h2 class="sec-h xl">Curated Beauty Services</h2>
+      </div>
+      <div class="tabs-wrap reveal">
+        <div class="tabs">
+          <button class="tab on" onclick="switchTab('lash',this)"><span class="ti">◎</span> Eyelash Extensions</button>
+          <button class="tab" onclick="switchTab('brow',this)"><span class="ti">✦</span> Eyebrow Services</button>
+          <button class="tab" onclick="switchTab('spa',this)"><span class="ti">◈</span> Head Spa</button>
+          <button class="tab" onclick="switchTab('wax',this)"><span class="ti">✂</span> Waxing</button>
+        </div>
+      </div>
+      <!-- LASH -->
+      <div class="panel on" id="pl-lash">
+        <div class="svc-grid">
+          <div class="svc-row"
+            onclick="openM('Elegant Set','$110','Ideal for beginners seeking a natural, refined lash enhancement.','Natural look,Lightweight,Beginner friendly,Professional application')">
+            <div class="svc-name">Elegant Set</div>
+            <div class="svc-desc">Ideal for beginners seeking a natural, refined lash enhancement.</div>
+            <div class="svc-price">$110</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Glamorous Set','$140','80% coverage for a fuller, more captivating look.','80% coverage,Enhanced definition,Fuller lashes,Classic style')">
+            <div class="svc-name">Glamorous Set</div>
+            <div class="svc-desc">80% coverage for a fuller, more captivating look.</div>
+            <div class="svc-price">$140</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Luxurious Set','$170','100% coverage for ultimate drama and fullness.','100% coverage,Maximum drama,Bold eyes,Experienced wearers')">
+            <div class="svc-name">Luxurious Set</div>
+            <div class="svc-desc">100% coverage for ultimate drama and fullness.</div>
+            <div class="svc-price">$170</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Hybrid Set','$210','50% single lashes and 50% volume for beautiful texture.','Textured look,Dimensional,Fuller than classic,Customized blend')">
+            <div class="svc-name">Hybrid Set</div>
+            <div class="svc-desc">50% single lashes and 50% volume for beautiful texture.</div>
+            <div class="svc-price">$210</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Volume Set','$260','Maximum density and a truly glamorous statement.','Intense fullness,Dramatic appeal,Lightweight fans,Long-lasting')">
+            <div class="svc-name">Volume Set</div>
+            <div class="svc-desc">Maximum density and a truly glamorous statement.</div>
+            <div class="svc-price">$260</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Eyelash Lift & Tint','$125','Natural curl and darker tint lasting for weeks.','Opens eyes,No mascara,Low maintenance,Lasts 6–8 weeks')">
+            <div class="svc-name">Eyelash Lift &amp; Tint</div>
+            <div class="svc-desc">Natural curl and darker tint lasting for weeks.</div>
+            <div class="svc-price">$125</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Lash Fix','$25','Quick professional correction for minor lash issues.','Fast repair,Prevents damage,Restores symmetry,Expert solution')">
+            <div class="svc-name">Lash Fix</div>
+            <div class="svc-desc">Quick professional correction for minor lash issues.</div>
+            <div class="svc-price">$25</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Lash Bath','$10','Deep cleansing to maximize retention before fills.','Better retention,Improves hygiene,Prevents buildup,Pre-fill prep')">
+            <div class="svc-name">Lash Bath</div>
+            <div class="svc-desc">Deep cleansing to maximize retention before fills.</div>
+            <div class="svc-price">$10</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Consultation','Free','15-minute personalized session to find your ideal lash style.','Expert advice,No commitment,15 minutes,Personalized')">
+            <div class="svc-name">Consultation</div>
+            <div class="svc-desc">15-minute personalized session with our experts.</div>
+            <div class="svc-price" style="font-size:16px;color:var(--muted);">Free</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Lash Tint','$30','Darken your natural lashes for a vibrant, mascara-free look.','Enhanced color,Smudge-proof,Waterproof,Perfect for light lashes')">
+            <div class="svc-name">Lash Tint</div>
+            <div class="svc-desc">Darken natural lashes for a vibrant, mascara-free look.</div>
+            <div class="svc-price">$30</div>
+          </div>
+        </div>
+      </div>
+      <!-- BROW -->
+      <div class="panel" id="pl-brow">
+        <div class="svc-grid">
+          <div class="svc-row"
+            onclick="openM('Eyebrow Tint','$35','Custom-blended tint for deeper, more defined brows.','Fuller brows,Long-lasting,Smudge-proof,Custom shade')">
+            <div class="svc-name">Eyebrow Tint</div>
+            <div class="svc-desc">Custom-blended tint for deeper, more defined brows.</div>
+            <div class="svc-price">$35</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Eyebrow Lamination','$125','Fluffy, defined brows set in place for 6–8 weeks.','Tames brows,Fuller look,Lasts 6–8 weeks,No daily styling')">
+            <div class="svc-name">Eyebrow Lamination</div>
+            <div class="svc-desc">Fluffy, defined brows set in place for 6–8 weeks.</div>
+            <div class="svc-price">$125</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Microblading / Microshading','$500','Semi-permanent brow artistry lasting 1–3 years.','Lasts 1–3 years,Natural strokes,Waterproof,Saves makeup time')">
+            <div class="svc-name">Microblading / Microshading</div>
+            <div class="svc-desc">Semi-permanent brow artistry lasting 1–3 years.</div>
+            <div class="svc-price">$500</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('6 Month Touch Up','$250','Essential refresh to maintain crisp, vibrant microbladed brows.','Prolongs results,Refreshes color,Maintains look,Expert care')">
+            <div class="svc-name">6 Month Touch Up</div>
+            <div class="svc-desc">Essential refresh to maintain crisp microbladed brows.</div>
+            <div class="svc-price">$250</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Permanent Lip Color','$500','Lip blushing to define and enhance your natural lip color. Includes 2 sessions.','Fuller lips,Long-lasting,Smudge-proof,Custom shade')">
+            <div class="svc-name">Permanent Lip Color</div>
+            <div class="svc-desc">Lip blushing for enhanced natural color. Includes 2 sessions.</div>
+            <div class="svc-price">$500</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Single Session Touch Up','$250','One-session refresh to maintain your permanent makeup vibrancy.','Quick boost,Maintains vibrancy,Extends longevity,Expert application')">
+            <div class="svc-name">Single Session Touch Up</div>
+            <div class="svc-desc">One-session refresh to maintain permanent makeup vibrancy.</div>
+            <div class="svc-price">$250</div>
+          </div>
+        </div>
+      </div>
+      <!-- SPA -->
+      <div class="panel" id="pl-spa">
+        <div class="svc-grid">
+          <div class="svc-row"
+            onclick="openM('Executive Package','$75','A revitalizing 45-minute head spa for busy professionals.','45 minutes,Stress relief,Scalp health,Quick pampering')">
+            <div class="svc-name">Executive Package</div>
+            <div class="svc-desc">A revitalizing 45-minute head spa for busy professionals.</div>
+            <div class="svc-price">$75</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Pampering Package','$100','60 minutes of bliss for complete body and mind relaxation.','60 minutes,Deep relaxation,Scalp circulation,Hair nourishment')">
+            <div class="svc-name">Pampering Package</div>
+            <div class="svc-desc">60 minutes of bliss for body and mind relaxation.</div>
+            <div class="svc-price">$100</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Platinum Package','$135','Our most comprehensive head spa — the pinnacle of relaxation.','Holistic rejuvenation,Comprehensive care,Ultimate relaxation,Luxurious')">
+            <div class="svc-name">Platinum Package</div>
+            <div class="svc-desc">Our most comprehensive head spa — the pinnacle of relaxation.</div>
+            <div class="svc-price">$135</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Massage Add-Ons','From $15','Extend your head spa with extra massage (10, 15, or 20 min).','10 min – $15,15 min – $20,20 min – $25,Deeper relaxation')">
+            <div class="svc-name">Massage Add-Ons</div>
+            <div class="svc-desc">Extra 10, 15, or 20 minutes of blissful massage.</div>
+            <div class="svc-price">From $15</div>
+          </div>
+        </div>
+      </div>
+      <!-- WAX -->
+      <div class="panel" id="pl-wax">
+        <div class="svc-grid">
+          <div class="svc-row"
+            onclick="openM('Upper Lip Wax','$15','Quick and gentle upper lip hair removal.','Silky smooth,Quick service,Reduces regrowth,Confidence')">
+            <div class="svc-name">Upper Lip</div>
+            <div class="svc-desc">Quick and gentle upper lip hair removal.</div>
+            <div class="svc-price">$15</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Eyebrow Wax','$20','Meticulously shaped brows that frame your face beautifully.','Precise shaping,Long-lasting,Enhances features,Quick')">
+            <div class="svc-name">Eyebrows</div>
+            <div class="svc-desc">Meticulously shaped to frame your face beautifully.</div>
+            <div class="svc-price">$20</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Under Arm Wax','$20','Weeks of smooth, hair-free underarms.','Long-lasting,Reduces irritation,Finer regrowth,Confidence')">
+            <div class="svc-name">Under Arms</div>
+            <div class="svc-desc">Weeks of smooth, hair-free underarms.</div>
+            <div class="svc-price">$20</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Half Leg Wax','$40','Smooth lower legs from knee down.','Long-lasting,Reduces regrowth,Comfortable,Perfect for shorts')">
+            <div class="svc-name">Half Leg</div>
+            <div class="svc-desc">Smooth lower legs from knee down.</div>
+            <div class="svc-price">$40</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Bikini Wax','$50','Professional and comfortable bikini wax.','Smooth finish,Long-lasting,Comfortable,Beach-ready')">
+            <div class="svc-name">Bikini</div>
+            <div class="svc-desc">Professional and comfortable bikini wax.</div>
+            <div class="svc-price">$50</div>
+          </div>
+          <div class="svc-row"
+            onclick="openM('Full Leg Wax','$70','Complete hair removal from thigh to ankle.','All-over smooth,Long-lasting,Reduced regrowth,Total confidence')">
+            <div class="svc-name">Full Leg</div>
+            <div class="svc-desc">Complete hair removal from thigh to ankle.</div>
+            <div class="svc-price">$70</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-vis reveal">
+        <div class="a-main">
+          <img src="images/sp4.jpg" alt="Where Artistry Meets Luxury" style="width:100%;height:100%;object-fit:cover;border-radius:8px;">
+        </div>
+
+        <div class="a-stat"><span class="a-stat-n">5K+</span><span class="a-stat-l">Happy Clients</span></div>
+      </div>
+      <div class="about-text reveal d1">
+        <div class="eyebrow"><span class="ey-line"></span>Our Story</div>
+        <h2 class="sec-h lg" style="margin-bottom:18px;">Where Artistry<br>Meets <em>Luxury</em></h2>
+        <p class="about-body">At Luxurious Lash Inc., we believe that beauty is an individual expression. Our mission is
+          to provide a serene escape where expert artistry and premium care converge to enhance your natural features.
+        </p>
+        <ul class="about-list">
+          <li><span class="a-icon">✓</span> Certified Master Lash Technicians</li>
+          <li><span class="a-icon">✓</span> Premium, Medical-Grade Adhesives</li>
+          <li><span class="a-icon">✓</span> Customized Styling for Every Eye Shape</li>
+          <li><span class="a-icon">✓</span> Serene, Private Treatment Suites</li>
+        </ul>
+        <a href="tel:(631) 346-3222" class="btn-dark-pill">Book Now &nbsp;→</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-inner">
+      <div class="gallery-header reveal" style="text-align:center;">
+        <div class="eyebrow center" style="margin-bottom:12px;"><span class="ey-line"></span>Client Gallery<span
+            class="ey-line"></span></div>
+        <h2 class="sec-h xl">Real Transformations</h2>
+      </div>
+      <p class="gallery-sub reveal">See the magic happen. Watch our latest client reveals and experience the Luxurious
+        Lash difference.</p>
+      <div class="gallery-grid">
+        <div class="g-card reveal d1">
+          <div class="g-bg g1" style="height:100%;position:relative;overflow:hidden;">
+            <img src="images/video 1.jpg" alt="Hybrid Lash Transformation" style="width:100%;height:100%;object-fit:cover;border-radius:8px;">
+          </div>
+          <div class="g-shadow"></div>
+          <a href="https://www.instagram.com/reel/DKLApkZpILU/?igsh=MWE5bnE3cjM2dGFueA==" target="_blank" class="g-btn">▶</a>
+          <div class="g-info">
+            <div class="g-tag">0:15</div>
+            <div class="g-title">Hybrid Lash Transformation</div>
+          </div>
+        </div>
+        <div class="g-card reveal d2">
+          <div class="g-bg g2" style="height:100%;position:relative;overflow:hidden;">
+            <img src="images/video 2.png" alt="Platinum Head Spa Experience" style="width:100%;height:100%;object-fit:cover;border-radius:8px;">
+          </div>
+          <div class="g-shadow"></div>
+          <a href="https://www.instagram.com/reel/C_LkFUEpHsV/?igsh=dm15MHBrazZoc3Vv" target="_blank" class="g-btn">▶</a>
+          <div class="g-info">
+            <div class="g-tag">0:29</div>
+            <div class="g-title">Platinum Head Spa Experience</div>
+          </div>
+        </div>
+        <div class="g-card reveal d3">
+          <div class="g-bg g3" style="height:100%;position:relative;overflow:hidden;">
+            <img src="images/video 3.jpg" alt="Volume Set Reveal" style="width:100%;height:100%;object-fit:cover;border-radius:8px;">
+          </div>
+          <div class="g-shadow"></div>
+          <a href="https://www.instagram.com/reel/Cn-sCIJrhj2/?igsh=MWRkZXIxZXZ0NHFs" target="_blank" class="g-btn">▶</a>
+          <div class="g-info">
+            <div class="g-tag">0:12</div>
+            <div class="g-title">Volume Set Reveal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="testi">
+    <div class="testi-inner">
+      <div class="t-header reveal" style="text-align:center;margin-bottom:16px;">
+        <h2 class="testi-h">Client Stories</h2>
+      </div>
+      <div class="stars reveal"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+          class="star">★</span><span class="star">★</span></div>
+      <div class="t-grid">
+        <div class="t-card reveal d1"><span class="t-qmark">"</span>
+          <p class="t-quote">The best lash experience I've ever had. The hybrid set is exactly what I wanted — natural
+            but with that extra pop. The studio is stunning!</p>
+          <div class="t-name">Sarah Jenkins</div>
+          <div class="t-role">Regular Client</div>
+        </div>
+        <div class="t-card reveal d2"><span class="t-qmark">"</span>
+          <p class="t-quote">I tried the Platinum Head Spa and I've never felt more relaxed. My scalp feels incredible
+            and the massage was out of this world.</p>
+          <div class="t-name">Michael Chen</div>
+          <div class="t-role">Executive Package</div>
+        </div>
+        <div class="t-card reveal d3"><span class="t-qmark">"</span>
+          <p class="t-quote">Professional, clean, and the results are always flawless. I wouldn't trust anyone else with
+            my brows. The lamination is a game changer.</p>
+          <div class="t-name">Emma Rodriguez</div>
+          <div class="t-role">Beauty Enthusiast</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section class="cta" id="cta">
+    <div class="reveal">
+      <div class="eyebrow center" style="margin-bottom:18px;"><span class="ey-line"></span>Get Started<span
+          class="ey-line"></span></div>
+      <h2 class="cta-h">Ready for your<br><em>transformation?</em></h2>
+      <p class="cta-p">Book your appointment today and discover the elegance of perfectly crafted beauty services.</p>
+      <a href="tel:(631) 346-3222" class="btn-fill">Book Your Experience</a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer id="footer">
+    <div class="ft-main">
+      <div>
+        <div class="ft-logo">
+          <img src="images/logo.png" alt="Luxurious Lash" style="height:35px;max-width:180px;object-fit:contain;">
+        </div>
+        <p class="ft-desc">Providing premium beauty services with a focus on artistry, luxury, and client satisfaction.
+          Your journey to effortless beauty starts here.</p>
+        <div class="ft-socials">
+          <a href="#" class="ft-soc" title="Instagram">◉</a>
+          <a href="#" class="ft-soc" title="Facebook">f</a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Quick Links</h4>
+        <ul class="ft-links">
+          <li><a href="#promos">Promotions</a></li>
+          <li><a href="#services">Service Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#">Training Courses</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Contact Us</h4>
+        <div class="ft-cr"><span class="ft-ci">◎</span><span class="ft-ct">1075 Portion Road<br>Farmingville, NY, USA</span></div>
+        <div class="ft-cr"><span class="ft-ci">☏</span><span class="ft-ct">(631) 346-3222</span></div>
+        <div class="ft-cr"><span class="ft-ci">◷</span><span class="ft-ct">Mon – Sat: 9am – 8pm<br>Sun: 10am –
+            6pm</span></div>
+      </div>
+      <div class="ft-col">
+        <h4>Find Us</h4>
+        <iframe width="100%" height="250" style="border:0;border-radius:8px;" loading="lazy" allowfullscreen="" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3016.0662481640327!2d-72.8486789!3d40.8567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e8157b1f5f5f5d%3A0x5f5f5f5f5f5f5f5f!2sLuxurious%20Lash!5e0!3m2!1sen!2sus!4v1234567890"></iframe>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <span class="ft-copy">© 2024 Luxurious Lash Inc. All Rights Reserved.</span>
+      <div class="ft-legal"><a href="#">Terms</a><a href="#">Privacy</a><a href="#">Accessibility</a></div>
+    </div>
+  </footer>
+
+  <!-- ── MODAL ── -->
+  <div id="modal">
+    <div class="m-box">
+      <button class="m-close" onclick="closeM()">✕</button>
+      <div class="m-label">Service Details</div>
+      <h3 class="m-name" id="mn"></h3>
+      <div class="m-price" id="mp"></div>
+      <p class="m-desc" id="md"></p>
+      <div class="m-tags" id="mt"></div>
+      <a href="tel:(631) 346-3222" class="btn-dark-pill" onclick="closeM()">Book This Service &nbsp;→</a>
+    </div>
+  </div>
+
+  <script>
+    window.addEventListener('scroll', () => { document.getElementById('mainnav').classList.toggle('scrolled', window.scrollY > 30); });
+
+    function switchTab(id, btn) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('on'));
+      document.querySelectorAll('.tab').forEach(b => b.classList.remove('on'));
+      document.getElementById('pl-' + id).classList.add('on');
+      btn.classList.add('on');
+    }
+
+    function openM(name, price, desc, tags) {
+      document.getElementById('mn').textContent = name;
+      document.getElementById('mp').textContent = price;
+      document.getElementById('md').textContent = desc;
+      const w = document.getElementById('mt'); w.innerHTML = '';
+      tags.split(',').forEach(t => { const s = document.createElement('span'); s.className = 'm-tag'; s.textContent = t.trim(); w.appendChild(s); });
+      document.getElementById('modal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeM() { document.getElementById('modal').classList.remove('open'); document.body.style.overflow = ''; }
+    document.getElementById('modal').addEventListener('click', function (e) { if (e.target === this) closeM(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeM(); });
+
+    const obs = new IntersectionObserver((entries) => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }); }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  </script>
+</body>
+
+</html>
